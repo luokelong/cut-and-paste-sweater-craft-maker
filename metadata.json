@@ -1,0 +1,8 @@
+{
+  "name": "Cut & Paste Sweater Craft Maker",
+  "description": "Customize sweater styles, patch themes, layout & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
